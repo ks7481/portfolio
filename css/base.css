@@ -1,0 +1,71 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { color-scheme: light dark; }
+body {
+  margin: 0; min-height: 100vh;
+  background: var(--bg); color: var(--text);
+  font: 1rem/1.6 var(--f-body);
+  padding-top: var(--frame-h);
+}
+h1, h2, h3 { font-family: var(--f-head); line-height: 1.15; margin: 0 0 .5em; }
+p { max-width: 68ch; }
+a { color: var(--accent); }
+:focus-visible { outline: var(--focus); outline-offset: 3px; box-shadow: var(--focus-halo); }
+.skip-link {
+  position: absolute; left: 12px; top: -100px; z-index: 100;
+  background: var(--ink); color: #fff; padding: .6rem 1rem; border-radius: 8px;
+}
+.skip-link:focus { top: 8px; }
+
+.desk-bar {
+  position: fixed; inset: 0 0 auto 0; height: var(--frame-h); z-index: 50;
+  display: flex; align-items: center; gap: 1rem; padding: 0 1rem;
+  color: var(--ink);
+  font: 500 .95rem var(--font-ui);
+  border-bottom: 2px solid var(--wood-dark);
+}
+.desk-bar a { color: var(--ink); text-decoration: none; padding: .5rem .75rem; border-radius: 8px; min-height: 44px; display: inline-flex; align-items: center; }
+.desk-bar a:hover { background: rgba(43,43,43,.12); }
+.desk-bar nav { margin-left: auto; display: flex; gap: .25rem; }
+
+.btn {
+  display: inline-flex; align-items: center; min-height: 44px; padding: .5rem 1.1rem;
+  background: var(--accent); color: var(--on-accent); border: 0; border-radius: 8px;
+  font: 600 1rem var(--f-body); text-decoration: none; cursor: pointer;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root) { animation: 260ms ease-in both zoom-out; }
+  ::view-transition-new(root) { animation: 320ms ease-out both zoom-in; }
+  @keyframes zoom-out { to { opacity: 0; transform: scale(1.08); } }
+  @keyframes zoom-in  { from { opacity: 0; transform: scale(.94); } }
+  .desk-bar { view-transition-name: desk-bar; }   /* frame stays put during the zoom */
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+.desk-bar { background: linear-gradient(#CFA97F, #C09A72); box-shadow: 0 3px 10px rgba(60,35,15,.28), inset 0 -1px 0 rgba(255,255,255,.22); }
+.menu-btn, .bar-title, .menu-pop { display: none; }
+.burger { width: 18px; height: 2px; background: currentColor; box-shadow: 0 6px currentColor, 0 -6px currentColor; border-radius: 2px; }
+@media (max-width: 700px) {
+  .desk-bar { gap: .7rem; padding: 0 .6rem; }
+  .desk-bar > a, .desk-bar > strong, .desk-bar nav { display: none; }
+  .menu-btn { display: inline-flex; align-items: center; gap: .6rem; min-height: 40px; padding: 0 .85rem; border: 2px solid var(--ink); border-radius: 10px; background: var(--paper); color: var(--ink); font: 600 .95rem var(--font-ui); cursor: pointer; }
+  .bar-title { display: block; font: 600 1rem var(--font-ui); color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .menu-pop { position: absolute; top: calc(100% + 6px); left: 8px; min-width: 230px; margin: 0; padding: 6px; list-style: none; background: var(--paper); border: 2px solid var(--ink); border-radius: 12px; box-shadow: 0 14px 28px rgba(60,35,15,.38); z-index: 60; }
+  .menu-pop:not([hidden]) { display: block; }
+  .menu-pop a { display: flex; align-items: center; min-height: 46px; padding: 0 14px; border-radius: 8px; color: var(--ink); text-decoration: none; font: 500 1rem var(--font-ui); }
+  .menu-pop a:hover, .menu-pop a[aria-current] { background: rgba(201,162,122,.38); }
+}
+
+body[data-page="about"], body[data-page="contact"], body[data-page="work"] {
+  background: linear-gradient(rgba(255,255,255,.08), rgba(60,35,15,.16)),
+    repeating-linear-gradient(98deg, #C9A27A 0 150px, #BC9468 150px 152px, #CDA77F 152px 330px, #C39B71 330px 332px), #C9A27A; }
+body[data-page="playground"] { background: radial-gradient(ellipse at 50% 0%, #F7F0E2, #E4DFD6 75%); }
+
+:focus-visible { outline-color: var(--focus-ring, var(--ink)); }
+.desk-bar :focus-visible, .skip-link:focus-visible { outline-color: var(--ink); }
+
+html { scroll-padding-top: calc(var(--frame-h) + 8px); }
+
+.load-error { max-width: 560px; margin: 32px auto; padding: 16px 20px; background: var(--paper); color: var(--ink); border: 2px solid var(--ink); border-radius: var(--radius); }
+.load-error a { color: var(--link-red); }

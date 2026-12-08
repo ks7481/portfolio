@@ -1,0 +1,21 @@
+/* Desk palette: the constant frame. Never overridden by a project theme. */
+:root {
+  --wall: #E9E6E0;
+  --paper: #F8F5EE;
+  --ink: #2B2B2B;
+  --wood: #C9A27A;
+  --wood-dark: #A8825C;
+  --periwinkle: #A8B9EB;
+  --sketch-red: #D9553A;   /* decorative only (pins, ID strip) */
+  --link-red: #B03A22;     /* text-safe version of the red for links and buttons */
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-note: "Caveat", cursive;
+  --font-ui: "Inter", system-ui, sans-serif;
+
+  --radius: 12px;
+  --frame-h: 48px;          /* height of the always-visible desk bar */
+  --focus: 3px solid var(--ink);
+  --focus-halo: 0 0 0 6px var(--periwinkle);
+}

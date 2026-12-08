@@ -1,0 +1,54 @@
+:root, [data-theme="desk"] {
+  --bg: var(--wall);  --surface: var(--paper);  --text: var(--ink);
+  --muted: #5A5A55;   --accent: var(--link-red); --on-accent: #fff;
+  --f-head: var(--font-display); --f-body: var(--font-body);
+}
+[data-theme="the-race"] {
+  --bg: #141414; --surface: #3C3C3C; --text: #FFFFFF; --muted: #C8C8C8;
+  --accent: #68E888; --on-accent: #141414;
+  --f-head: "Barlow Condensed", Impact, sans-serif; --f-body: "Barlow", system-ui, sans-serif;
+}
+[data-theme="game-hub"] {
+  --bg: #141414; --surface: #1E1E1E; --text: #FFFFFF; --muted: #BDBDBD;
+  --accent: #D86828; --on-accent: #141414;
+  --f-head: "Press Start 2P", monospace; --f-body: var(--font-body);
+}
+[data-theme="sync-or-sink"] {
+  --bg: #0F0F0F; --surface: #000060; --text: #FFFFFF; --muted: #C9C9E0;
+  --accent: #F09C3A; --on-accent: #0F0F0F;
+  --f-head: "Oxanium", sans-serif; --f-body: "Share Tech Mono", monospace;
+}
+[data-theme="tkt"] {
+  --bg: #F5F5F5; --surface: #FFFFFF; --text: #111111; --muted: #4D4D4D;
+  --accent: #7A6215; --on-accent: #FFFFFF;      /* darker gold: passes on light */
+  --f-head: "Schibsted Grotesk", sans-serif; --f-body: "IBM Plex Sans", sans-serif;
+}
+
+[data-theme="begin"] {
+  --bg: #F1F4F5; --surface: #FFFFFF; --text: #1F2A2E; --muted: #4A5A5F;
+  --accent: #2F6F5A; --on-accent: #fff;
+  --f-head: "Cormorant Garamond", serif; --f-body: "Quicksand", sans-serif;
+}
+[data-theme="begin"][data-mood="chaotic"] {
+  --bg: #0D0D0D; --surface: #281318; --text: #FFFFFF; --muted: #E0C8CC;
+  --accent: #F5A030; --on-accent: #0D0D0D;
+  --f-head: "Bebas Neue", Impact, sans-serif; --f-body: "IBM Plex Mono", monospace;
+}
+[data-theme="begin"][data-mood="analytical"] {
+  --bg: #0C101A; --surface: #111822; --text: #78E8A0; --muted: #A9D8BC;
+  --accent: #78E8A0; --on-accent: #0C101A;
+  --f-head: "JetBrains Mono", monospace; --f-body: "JetBrains Mono", monospace;
+}
+[data-theme="begin"][data-mood="curious"] {
+  --bg: #191624; --surface: #1F1A2E; --text: #F3F4FD; --muted: #D6CFEA;
+  --accent: #E0A8F0; --on-accent: #191624;
+  --f-head: "Playfair Display", serif; --f-body: var(--font-body);
+}
+[data-theme="begin"][data-mood="playful"] {
+  --bg: #F3F4FD; --surface: #FFFFFF; --text: #2A2540; --muted: #4F4A68;
+  --accent: #B3238A; --on-accent: #fff;
+  --f-head: "Nunito", sans-serif; --f-body: "Quicksand", sans-serif;
+}
+
+[data-theme="the-race"], [data-theme="game-hub"], [data-theme="sync-or-sink"],
+[data-theme="begin"][data-mood="chaotic"], [data-theme="begin"][data-mood="analytical"], [data-theme="begin"][data-mood="curious"] { --focus-ring: #FFFFFF; }

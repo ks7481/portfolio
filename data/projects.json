@@ -1,0 +1,146 @@
+{
+  "work": [
+    {
+      "slug": "the-race",
+      "title": "The Race",
+      "theme": "the-race",
+      "depth": "deep",
+      "summary": "A browser game that starts as a simple race and turns into a never-ending loop about competition.",
+      "year": "Fall, freshman year",
+      "tools": [
+        "p5.js",
+        "JavaScript"
+      ],
+      "description": "An interactive browser game made with p5.js about the competitive nature of people. It presents itself as a simple race game, then becomes a loop that mirrors a modern life built on competition, from school to work.",
+      "intent": "I wanted to explore life as an unwinnable game: ease, then pressure, then frustration. You can try repeatedly and still lose, and what matters is how you handle it.",
+      "embed": "the-race/index.html",
+      "video": "assets/the-race-playthrough.mp4",
+      "thumb": "assets/the-race-thumb.jpg",
+      "keyboardHelp": "Arrow keys steer. Shift boosts from level 4. Enter or Space advances. M mutes. F toggles fullscreen. Press Tab to leave the game.",
+      "fonts": "Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600",
+      "folderColor": "#68E888"
+    },
+    {
+      "slug": "begin",
+      "title": "Begin",
+      "theme": "begin",
+      "depth": "deep",
+      "summary": "A website that redesigns itself around a personality quiz and how you move your cursor.",
+      "year": "Spring, freshman year",
+      "tools": [
+        "JavaScript",
+        "EJS",
+        "CSS"
+      ],
+      "description": "A site that changes its design from a quiz and from tracked cursor movement, clicks, and time on page. Slower explorers get layouts with hidden content; fast, direct visitors get a minimal one.",
+      "intent": "I wanted to explore the relationship between users and a website, and how much a site can learn from actions alone.",
+      "videos": [
+        "assets/begin-run-1.mp4",
+        "assets/begin-run-2.mp4"
+      ],
+      "thumb": "assets/begin-thumb.jpg",
+      "fonts": "Cormorant+Garamond:wght@500;700&family=Quicksand:wght@400;600&family=Bebas+Neue&family=IBM+Plex+Mono&family=JetBrains+Mono&family=Playfair+Display:ital@1&family=Nunito:wght@700",
+      "folderColor": "#E8384F"
+    },
+    {
+      "slug": "game-hub",
+      "title": "Game Hub",
+      "theme": "game-hub",
+      "depth": "brief",
+      "summary": "Five games played with two potentiometers and one button.",
+      "year": "Fall, freshman year",
+      "tools": [
+        "p5.js",
+        "Arduino"
+      ],
+      "description": "Built from my first serial-communication sketch, a ping pong game. Inspired by Roblox hubs, it grew into five games controlled by two potentiometers and one button.",
+      "video": "assets/game-hub-playthrough.mp4",
+      "thumb": "assets/game-hub-thumb.jpg",
+      "fonts": "Press+Start+2P&family=DM+Sans:wght@400;600",
+      "folderColor": "#D86828"
+    },
+    {
+      "slug": "sync-or-sink",
+      "title": "Sync or Sink",
+      "theme": "sync-or-sink",
+      "depth": "brief",
+      "summary": "A co-op browser game where two players bridge an information gap to keep a system stable.",
+      "year": "Spring, freshman year",
+      "tools": [
+        "JavaScript",
+        "Arduino"
+      ],
+      "description": "Players take the roles of Mission Control and Field Operator. Each sees different information and must communicate it to stabilize the system across 5 timed levels.",
+      "videos": [
+        "assets/sync-or-sink-1.mp4",
+        "assets/sync-or-sink-2.mp4"
+      ],
+      "thumb": "assets/sync-or-sink-thumb.jpg",
+      "fonts": "Oxanium:wght@600;700&family=Share+Tech+Mono",
+      "folderColor": "#F09C3A"
+    },
+    {
+      "slug": "tkt",
+      "title": "TKT: The Client Collective",
+      "theme": "tkt",
+      "depth": "brief",
+      "summary": "A hairstylist's site reimagined as a community built on client voices.",
+      "year": "Spring, freshman year",
+      "tools": [
+        "Figma",
+        "HTML",
+        "CSS"
+      ],
+      "description": "Instead of booking or e-commerce, the site centres service and product reviews, an Ask the Stylist Q&A, and an estimate tool for custom units.",
+      "screenshots": [],
+      "thumb": "assets/tkt-thumb.jpg",
+      "todo": "Final-site screenshots coming.",
+      "fonts": "Schibsted+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;600",
+      "folderColor": "#C9A94B"
+    }
+  ],
+  "playground": [
+    {
+      "title": "The Night the Harbor Bell Stopped",
+      "line": "Six clues, one silence. Solve the mystery.",
+      "url": "https://ks7481.github.io/front-end-web/week5/",
+      "thumb": "assets/pg-harbor-bell.jpg"
+    },
+    {
+      "title": "Potion Mixer",
+      "line": "Pick a cauldron, add up to 4 ingredients, then bottle your brew.",
+      "url": "https://ks7481.github.io/front-end-web/week7/",
+      "thumb": "assets/pg-potion-mixer.jpg"
+    },
+    {
+      "title": "Who Took the Blue Ribbon Pie?",
+      "line": "Who took the pie? Play to crack the case.",
+      "url": "https://ks7481.github.io/front-end-web/week8/",
+      "thumb": "assets/pg-blue-ribbon.jpg"
+    },
+    {
+      "title": "The Commissions",
+      "line": "Who's leaving these slips? Can you complete them all?",
+      "url": "https://ks7481.github.io/front-end-web/week9/hw/",
+      "thumb": "assets/pg-commissions.jpg"
+    },
+    {
+      "title": "Mini Library",
+      "line": "Three shelves to explore and one to build for you.",
+      "url": "https://ks7481.github.io/front-end-web/week10/",
+      "thumb": "assets/pg-mini-library.jpg"
+    },
+    {
+      "title": "Daylight Ribbon",
+      "line": "A year of daylight. Pick a city or two to compare.",
+      "url": "https://ks7481.github.io/front-end-web/week11/",
+      "thumb": "assets/pg-daylight-ribbon.jpg"
+    }
+  ],
+  "person": {
+    "name": "Karen S",
+    "intro": "Student \u00b7 Coder \u00b7 Artist \u00b7 Designer",
+    "email": "karensefordzi@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/karen-sefordzi"
+  }
+}

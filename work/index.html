@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Work | The Desk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat&family=DM+Sans:wght@400;600&family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/tokens.css"><link rel="stylesheet" href="../css/themes.css"><link rel="stylesheet" href="../css/base.css"><link rel="stylesheet" href="../css/work.css">
+    
+    <script src="../js/site.js" defer></script>
+  </head>
+  <body data-theme="desk" data-page="work" data-root="../">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="desk-bar"><a href="../" style="font-weight:600">&larr; Back to desk</a><nav aria-label="All pages"><a href="../work/" aria-current="page">Work</a><a href="../about/">About</a><a href="../contact/">Contact</a><a href="../playground/">Playground</a></nav></header>
+    <main class="laptop" id="content">
+      <div class="lid" id="lid"><span class="cam" aria-hidden="true"></span>
+        <div class="screen">
+          <button class="desk-icon" id="restore" type="button" hidden><svg viewBox="0 0 96 76" aria-hidden="true"><path d="M4 12a8 8 0 0 1 8-8h22l8 10h42a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8z" fill="#C9A27A" stroke="#2B2B2B" stroke-width="4"/></svg><span>Projects</span></button>
+          <section class="window" id="win" aria-label="Projects window">
+            <div class="titlebar"><div class="lights">
+              <a class="dot red" href="../" aria-label="Close: shut the laptop and return to the desk"></a>
+              <button class="dot yellow" id="min" type="button" aria-label="Minimize the projects window"></button>
+              <button class="dot green" id="max" type="button" aria-pressed="false" aria-label="Make the laptop fill the screen"></button></div>
+              <span class="wtitle">Projects</span></div>
+            <div class="files"><h1>Projects</h1><ul class="folders" id="folder-list"></ul></div>
+          </section>
+        </div>
+      </div><div class="hinge" aria-hidden="true"></div>
+    </main>
+  </body>
+</html>

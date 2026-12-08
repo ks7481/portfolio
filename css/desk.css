@@ -1,0 +1,28 @@
+.stage { height: calc(100vh - var(--frame-h)); background: #C9A27A; display: flex; overflow: hidden; }
+.stage svg { display: block; width: 100%; height: 100%; }
+#L-wall, #L-bshadow, #L-desk, #L-vig { pointer-events: none; }   /* the shading layers must never block clicks */
+.hot { cursor: pointer; outline: none; }
+.hot .ring { fill: none; stroke: var(--ink); stroke-width: 4; stroke-dasharray: 12 7; opacity: 0; pointer-events: none; }
+.hot:focus-visible .ring { opacity: 1; }          /* dashed outline for keyboard Tab only, not on mouse hover */
+.hot .lift { transition: transform .18s ease; }
+.hot:hover .lift, .hot:focus-visible .lift { transform: translateY(-8px); }
+.m-home { display: none; }
+
+@media (max-width: 700px) {
+  .stage { display: none; }
+  .m-home { display: grid; gap: 12px; padding: 14px; background: linear-gradient(#F2EADD, var(--wall)); min-height: calc(100vh - var(--frame-h)); align-content: start; }
+  .m-card { display: flex; align-items: center; gap: 14px; padding: 14px; background: var(--paper); color: var(--ink); border: 2px solid var(--ink); border-radius: var(--radius);
+    box-shadow: 0 6px 14px rgba(60,35,15,.18); text-decoration: none; min-height: 64px; }
+  .m-card strong { display: block; font: 700 1.15rem var(--font-ui); }
+  .m-card small { display: block; color: #5A5A55; font: 400 .9rem var(--font-body); }
+  .m-id strong { font-family: var(--font-display); font-size: 1.4rem; }
+  .m-card svg { flex: none; width: 52px; height: 52px; }
+  .m-laptop { flex-direction: column; align-items: stretch; background: #E9E2D2; }
+  .m-screen { background: var(--paper); border: 2px solid var(--ink); border-radius: 8px; padding: 26px 14px; text-align: center; }
+  .m-screen span { font: 700 1.25rem var(--font-display); display: block; }
+  .m-open { display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 10px; background: var(--ink); color: #fff; text-decoration: none; font: 600 1rem var(--font-ui); }
+}
+@media (prefers-reduced-motion: reduce) { .hot .lift { transition: none; } .hot:hover .lift, .hot:focus-visible .lift { transform: none; } }
+
+.scene-fallback { margin: auto; padding: 24px 28px; background: var(--paper); color: var(--ink); border: 2px solid var(--ink); border-radius: var(--radius); }
+.scene-fallback a { color: var(--link-red); }
